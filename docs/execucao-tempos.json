@@ -1,0 +1,24 @@
+{
+  "ranAt": "2026-12-30T14:12:00-03:00",
+  "baseUrl": "http://localhost:3000",
+  "codeceptjs": "4.2.12",
+  "browser": "chromium headless",
+  "totalWallMs": 237546,
+  "runs": [
+    { "name": "health", "command": "GET /api/health", "exit": 0, "wallMs": 179, "result": "ok" },
+    { "name": "modulo-01", "exit": 0, "wallMs": 10019, "runner": "772ms", "passed": 1 },
+    { "name": "modulo-02", "exit": 0, "wallMs": 10911, "runner": "3s", "passed": 1 },
+    { "name": "modulo-03", "exit": 0, "wallMs": 12277, "runner": "4s", "passed": 3 },
+    { "name": "modulo-04-debug", "exit": 0, "wallMs": 9774, "runner": "2s", "passed": 1 },
+    { "name": "modulo-05", "exit": 0, "wallMs": 11716, "runner": "4s", "passed": 1 },
+    { "name": "modulo-06", "exit": 0, "wallMs": 12103, "runner": "5s", "passed": 2 },
+    { "name": "modulo-07", "exit": 0, "wallMs": 11996, "runner": "5s", "passed": 2 },
+    { "name": "npm-test", "exit": 0, "wallMs": 28595, "runner": "21s", "passed": 11 },
+    { "name": "test-smoke", "exit": 0, "wallMs": 9067, "runner": "4s", "passed": 2 },
+    { "name": "test-headless", "exit": 0, "wallMs": 28480, "runner": "22s", "passed": 11 },
+    { "name": "test-debug", "exit": 0, "wallMs": 29819, "runner": "23s", "passed": 11 },
+    { "name": "test-workers", "exit": 0, "wallMs": 24887, "runner": "21s", "passed": 11 },
+    { "name": "test-ci", "exit": 0, "wallMs": 28746, "runner": "22s", "passed": 11 },
+    { "name": "test-verbose", "exit": 1, "wallMs": 5890, "passed": 0, "error": "wmic os get Caption" }
+  ]
+}

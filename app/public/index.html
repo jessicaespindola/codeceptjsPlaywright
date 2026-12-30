@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quadro de tarefas</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section id="login-view" class="card" aria-labelledby="login-title">
+        <p class="eyebrow">Estudos CodeceptJS</p>
+        <h1 id="login-title">Entrar no quadro</h1>
+        <p class="lead">Use o usuário de demonstração ou crie uma conta para praticar login, cadastro e lista.</p>
+
+        <form id="login-form" novalidate>
+          <label for="username">Usuário</label>
+          <input id="username" name="username" autocomplete="username" />
+
+          <label for="password">Senha</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" />
+
+          <p id="login-error" class="error" role="alert" hidden></p>
+          <button type="submit">Entrar</button>
+        </form>
+
+        <p class="switch">
+          Ainda não tem conta?
+          <button id="go-register" type="button" class="link">Criar conta</button>
+        </p>
+      </section>
+
+      <section id="register-view" class="card" hidden aria-labelledby="register-title">
+        <p class="eyebrow">Estudos CodeceptJS</p>
+        <h1 id="register-title">Criar conta</h1>
+        <p class="lead">Cadastre um usuário para entrar no quadro.</p>
+
+        <form id="register-form" novalidate>
+          <label for="register-username">Novo usuário</label>
+          <input id="register-username" name="register-username" autocomplete="username" />
+
+          <label for="register-password">Senha da conta</label>
+          <input id="register-password" name="register-password" type="password" autocomplete="new-password" />
+
+          <label for="register-confirm">Confirmar senha</label>
+          <input id="register-confirm" name="register-confirm" type="password" autocomplete="new-password" />
+
+          <p id="register-error" class="error" role="alert" hidden></p>
+          <p id="register-success" class="success" hidden></p>
+          <button type="submit">Cadastrar</button>
+        </form>
+
+        <p class="switch">
+          Já tem conta?
+          <button id="go-login" type="button" class="link">Entrar</button>
+        </p>
+      </section>
+
+      <section id="board-view" class="card" hidden aria-labelledby="board-title">
+        <header class="board-header">
+          <div>
+            <p class="eyebrow">Sessão ativa</p>
+            <h1 id="board-title">Quadro de tarefas</h1>
+            <p id="welcome" class="lead"></p>
+          </div>
+          <button id="logout" type="button" class="secondary">Sair</button>
+        </header>
+
+        <form id="task-form" novalidate>
+          <label for="title">Título</label>
+          <input id="title" name="title" />
+
+          <label for="priority">Prioridade</label>
+          <select id="priority" name="priority">
+            <option>Baixa</option>
+            <option selected>Média</option>
+            <option>Alta</option>
+          </select>
+
+          <label class="checkbox">
+            <input id="urgent" name="urgent" type="checkbox" />
+            Urgente
+          </label>
+
+          <p id="task-error" class="error" role="alert" hidden></p>
+          <button type="submit">Adicionar</button>
+        </form>
+
+        <p id="empty-state" class="empty">Nenhuma tarefa ainda.</p>
+        <ul id="task-list" class="task-list" aria-label="Lista de tarefas"></ul>
+      </section>
+    </main>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
